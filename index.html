@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Gi Boesch</div>
+        <nav>
+            <ul>
+                <li><a href="#about" data-en="About Me" data-pt="Sobre Mim">About Me</a></li>
+                <li><a href="#skills" data-en="Skills" data-pt="Competências">Skills</a></li>
+                <li><a href="#projects" data-en="Projects" data-pt="Projetos">Projects</a></li>
+                <li><a href="#contact" data-en="Contact" data-pt="Contato">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-buttons">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i> <span data-en="Dark Mode" data-pt="Modo Escuro">Dark Mode</span>
+            </button>
+            <button class="language-toggle" id="languageToggle">
+                <i class="fas fa-globe"></i> <span data-en="Portuguese" data-pt="English">Portuguese</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="about">
+                <div class="about-content">
+                    <img src="photo.jpg" alt="Profile Photo" class="profile-img">
+                    <div class="about-text">
+                        <h2 data-en="About Me" data-pt="Sobre Mim">About Me</h2>
+                        <p data-en="Hello! My name is Giovanna Boesch , and I'm a student studying Internet Computing (InfoNet) at ETEC Adhemar Batista Heméritas. I'm passionate about technology and constantly strive to learn and improve my knowledge of programming, design, web development, and digital tools." data-pt="Olá! Meu nome Giovanna Boesch, sou estudante do curso de Informática para Internet (InfoNet) na ETEC Adhemar Batista Heméritas. Tenho grande interesse pela área de tecnologia e busco constantemente aprender e aprimorar meus conhecimentos em programação, design, desenvolvimento web e ferramentas digitais.">Hello! My name is Giovanna Boesch , and I'm a student studying Internet Computing (InfoNet) at ETEC Adhemar Batista Heméritas. I'm passionate about technology and constantly strive to learn and improve my knowledge of programming, design, web development, and digital tools.</p>
+
+                        <p data-en="During my training, I'm acquiring technical and practical skills that allow me to create creative and functional solutions for different needs, combining theory and practice. Furthermore, I highly value teamwork, the exchange of experiences, and the pursuit of innovation." data-pt="Durante minha formação, estou adquirindo habilidades técnicas e práticas que me permitem criar soluções criativas e funcionais para diferentes necessidades, unindo teoria e prática. Além disso, valorizo muito o trabalho em equipe, a troca de experiências e a busca por inovação.">During my training, I'm acquiring technical and practical skills that allow me to create creative and functional solutions for different needs, combining theory and practice. Furthermore, I highly value teamwork, the exchange of experiences, and the pursuit of innovation.</p>
+                        <p data-en="My goal is to continue developing as a technology professional, contributing to projects that involve creativity, efficiency, and positive impact." data-pt="Meu objetivo é continuar me desenvolvendo como profissional de tecnologia, contribuindo com projetos que envolvam criatividade, eficiência e impacto positivo.">My goal is to continue developing as a technology professional, contributing to projects that involve creativity, efficiency, and positive impact.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="skills">
+                <h2 data-en="My Skills" data-pt="Minhas Competências">My Skills</h2>
+                <div class="skills-container">
+                    <div class="skill html">
+                        <i class="fab fa-html5"></i>
+                        <h3>HTML5</h3>
+                        <p data-en="Semantic markup, accessibility, and modern structure" data-pt="Marcação semântica, acessibilidade e estrutura moderna">Semantic markup, accessibility, and modern structure</p>
+                    </div>
+                    <div class="skill css">
+                        <i class="fab fa-css3-alt"></i>
+                        <h3>CSS3</h3>
+                        <p data-en="Responsive design, animations, and modern layouts" data-pt="Design responsivo, animações e layouts modernos">Responsive design, animations, and modern layouts</p>
+                    </div>
+                    <div class="skill js">
+                        <i class="fab fa-js-square"></i>
+                        <h3>JavaScript</h3>
+                        <p data-en="ES6+, DOM manipulation, and interactive web features" data-pt="ES6+, manipulação de DOM e recursos web interativos">ES6+, DOM manipulation, and interactive web features</p>
+                    </div>
+                    <div class="skill figma">
+                        <i class="fab fa-figma"></i>
+                        <h3>Figma</h3>
+                        <p data-en="UI/UX design, prototyping, and collaboration" data-pt="Design UI/UX, prototipagem e colaboração">UI/UX design, prototyping, and collaboration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <div class="projects">
+                <h2 data-en="My Projects" data-pt="Meus Projetos">My Projects</h2>
+                <div class="projects-container">
+                    <div class="project">
+                        <img src="Bibliotrack.png" alt="Books App" class="project-img">
+                        <div class="project-info">
+                            <h3 data-en="Books App" data-pt="Aplicativo de livros">Books App</h3>
+                            <p data-en="A delivery app, but not just any app, one for regional foods, typical of Brazil!." data-pt="Um aplicativo aonde você pode fazer resenhas e avaliar seus livros preferidos.">A delivery app, but not just any app, one for regional foods, typical of Brazil!.</p>
+                            <a href="https://www.figma.com/proto/nLx2cmLzKiS3a6APMoBWI5/Untitled?node-id=61-2&starting-point-node-id=18%3A8" class="project-link" data-en="View Project" data-pt="Ver Projeto">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="BrasilnaPanela.png" alt="Brazil in the Pan" class="project-img">
+                        <div class="project-info">
+                            <h3 data-en="Brazil in the Pan" data-pt="Brasil na Panela">Brazil in the Pan</h3>
+                            <p data-en="An interactive dashboard with data visualization charts and real-time updates." data-pt="Um aplicativo de delivery, mas não um qualquer, um de comidas regionais, típicas do Brasil!.">An interactive dashboard with data visualization charts and real-time updates.</p>
+                            <a href="https://www.figma.com/proto/cfepgTtEGCmgiDPaOanKAq/Untitled?node-id=25-19&starting-point-node-id=25%3A15" class="project-link" data-en="View Project" data-pt="Ver Projeto">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <img src="west.png" alt="Travel App" class="project-img">
+                        <div class="project-info">
+                            <h3 data-en="West Stickers" data-pt="West Adesivos">West Stickers</h3>
+                            <p data-en="App for a sticker, banner, etc. company. Made with Draw.io." data-pt="Aplicativo de uma empresa de adesivos, banners e etc. Feito no Draw.io.">App for a sticker, banner, etc. company. Made with Draw.io.</p>
+                            <a href="https://www.canva.com/design/DAG0EmUEAQ0/ErkFmZRuYnbCDCtxq-okMQ/edit" class="project-link" data-en="View Project" data-pt="Ver Projeto">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="contact">
+                <h2 data-en="Get In Touch" data-pt="Entre em Contato">Get In Touch</h2>
+                <div class="contact-buttons">
+                    <a href="https://github.com/giboesch" target="_blank" class="contact-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://www.instagram.com/gi.boesch?igsh=dnR2OGc0eWVqcmVu" target="_blank" class="contact-btn">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="mailto:giovannaandradeboesch@gmail.com" class="contact-btn">
+                        <i class="fas fa-envelope"></i> <span data-en="Email" data-pt="E-mail">Email</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 <span data-en="My Portfolio" data-pt="Meu Portfólio">My Portfolio</span>. <span data-en="All rights reserved." data-pt="Todos os direitos reservados.">All rights reserved.</span></p>
+    </footer>
+
+        <script src="script.js"></script>
+</html>
